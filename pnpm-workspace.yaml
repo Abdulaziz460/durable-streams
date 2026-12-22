@@ -11,3 +11,4 @@ ignoredBuiltDependencies:
   - "@parcel/watcher"
   - "@swc/core"
   - lmdb
+trustLockfile: true

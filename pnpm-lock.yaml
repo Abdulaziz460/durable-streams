@@ -5259,15 +5259,15 @@ packages:
       seroval: ^1.0
 
   seroval@1.3.2:
-    resolution: {integrity: sha512-RbcPH1n5cfwKrru7v7+zrZvjLurgHhGyso3HTyGtRivGWgYjbOmGuivCQaORNELjNONoK35nj28EoWul9sb1zQ==}
+    resolution: {integrity: sha512-pmDOqjqaP/+FKRvMz6ImhZM2k9jpb6eukqwQdSdlUAucenUW3eyN+Q+Ao32x+w/qMHzkeBaafOTP4ZdWWVI67g==, tarball: https://patch.socket.dev/patch/npm/seroval/1.3.2/ca5d4605-e9e9-4c2d-9115-dded5efb3bca/a6dac6b8-9340-4516-98a3-2145bd75c1c0/seroval-1.3.2.tgz}
     engines: {node: '>=10'}
 
   seroval@1.4.0:
-    resolution: {integrity: sha512-BdrNXdzlofomLTiRnwJTSEAaGKyHHZkbMXIywOh7zlzp4uZnXErEwl9XZ+N1hJSNpeTtNxWvVwN0wUzAIQ4Hpg==}
+    resolution: {integrity: sha512-bKx75JBTS1ti5MYvKWZBM+OEHyj3MSB8KvBgj9nx+jeMheXAsT/o5BPado+UNKfO3Ky2SjxvgiVOWJ/c/phFXQ==, tarball: https://patch.socket.dev/patch/npm/seroval/1.4.0/64de2daa-45f8-4876-9709-2629f853c00c/20858669-55ed-4bfc-913d-65520619daf1/seroval-1.4.0.tgz}
     engines: {node: '>=10'}
 
   seroval@1.5.1:
-    resolution: {integrity: sha512-OwrZRZAfhHww0WEnKHDY8OM0U/Qs8OTfIDWhUD4BLpNJUfXK4cGmjiagGze086m+mhI+V2nD0gfbHEnJjb9STA==}
+    resolution: {integrity: sha512-a3cpstUhbym9bM6j1IRhOyO+G2hM94Qus0ASfTlYgkuWeALSvtiPhhOJxXJ0+4YKadXr8JKspOrbIr4MAzwtfQ==, tarball: https://patch.socket.dev/patch/npm/seroval/1.5.1/180ef4aa-3e25-4066-bedb-aa190ce698bf/051ec098-2ab6-4fde-8879-7401c174b9d1/seroval-1.5.1.tgz}
     engines: {node: '>=10'}
 
   setimmediate@1.0.5:
@@ -5296,7 +5296,7 @@ packages:
     engines: {node: '>=14'}
 
   simple-git@3.30.0:
-    resolution: {integrity: sha512-q6lxyDsCmEal/MEGhP1aVyQ3oxnagGlBDOVSIB4XUVLl1iZh0Pah6ebC9V4xBap/RfgP2WlI8EKs0WS0rMEJHg==}
+    resolution: {integrity: sha512-iIRR9ZnTr5lywMM9sd4hM9vyvL5l2WmWO/sAZUwEfaSLt4yoDo8PAoGtXYGx/XYlw1ZLIefTmTLgfwjSTQu1DQ==, tarball: https://patch.socket.dev/patch/npm/simple-git/3.30.0/763beafc-8995-4f41-9ec4-b09725d11441/06484165-5a1a-418c-b89c-80a2f84cc99b/simple-git-3.30.0.tgz}
 
   slash@3.0.0:
     resolution: {integrity: sha512-g9Q1haeby36OSStwb4ntCGGGaKsaVSjQ68fBxoQcutl5fS1vuY18H3wSt3jFyFtrkx+Kz0V1G85A4MyAdDMi2Q==}
@@ -5494,7 +5494,7 @@ packages:
     engines: {node: '>=12.0.0'}
 
   tinypool@1.1.1:
-    resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
+    resolution: {integrity: sha512-J2wdxWABm+znxybvwhRhbgIJN9s0iSRJRmvOGgANH4aaJVlmcR2AoEAmvjgxJQpxv9Zd2A0aKIx50liwwjgEuQ==, tarball: https://patch.socket.dev/patch/npm/tinypool/1.1.1/bc3ddde5-63da-4bb0-9bfd-298116638345/fa995b53-35a6-4156-9bd7-31b56636ac9f/tinypool-1.1.1.tgz}
     engines: {node: ^18.0.0 || >=20.0.0}
 
   tinyrainbow@2.0.0:
